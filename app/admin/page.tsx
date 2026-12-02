@@ -43,14 +43,14 @@ export default async function AdminHome() {
         </div>
         <Link
           href="/admin/new"
-          className="rounded-lg bg-brand-700 px-4 py-2.5 text-sm font-semibold text-ink-50 transition hover:bg-white"
+          className="rounded-lg bg-brand-700 px-4 py-2.5 text-sm font-semibold text-ink-50 transition hover:bg-ink-800"
         >
           Nieuwe offerte
         </Link>
       </div>
 
       {proposals.length === 0 ? (
-        <div className="mt-10 rounded-2xl border border-dashed border-white/10 p-12 text-center">
+        <div className="mt-10 rounded-2xl border border-dashed border-ink-900/10 p-12 text-center">
           <p className="text-ink-500">Nog geen offertes.</p>
           <Link
             href="/admin/new"
@@ -64,14 +64,14 @@ export default async function AdminHome() {
           {proposals.map((p) => (
             <li
               key={p.id}
-              className="rounded-2xl border border-white/10 bg-surface/60 p-5 transition hover:border-white/20"
+              className="rounded-2xl border border-ink-900/10 bg-surface/60 p-5 transition hover:border-ink-900/20"
             >
               <div className="flex flex-wrap items-start justify-between gap-4">
                 <div className="min-w-0">
                   <div className="flex items-center gap-3">
                     <Link
                       href={`/admin/${p.id}/edit`}
-                      className="truncate font-display text-base font-medium text-ink-900 hover:text-white"
+                      className="truncate font-display text-base font-medium text-ink-900 hover:text-ink-900"
                     >
                       {p.projectTitle}
                     </Link>

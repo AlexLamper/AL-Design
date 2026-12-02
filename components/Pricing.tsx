@@ -34,7 +34,7 @@ export default function Pricing() {
             }`}
           >
             {pkg.highlight && (
-              <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-white px-4 py-1 text-xs font-semibold text-ink-50 shadow-soft">
+              <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-ink-900 px-4 py-1 text-xs font-semibold text-ink-50 shadow-soft">
                 Meest gekozen
               </span>
             )}
@@ -63,7 +63,7 @@ export default function Pricing() {
               href="/contact"
               className={`group mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all ${
                 pkg.highlight
-                  ? "bg-white text-ink-50 shadow-soft hover:bg-ink-700"
+                  ? "bg-ink-900 text-ink-50 shadow-soft hover:bg-ink-700"
                   : "border border-ink-200 text-ink-800 hover:border-accent-400 hover:text-accent-400"
               }`}
             >

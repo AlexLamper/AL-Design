@@ -82,7 +82,7 @@ export default function Header() {
         <div className="hidden items-center gap-3 md:flex">
           <Link
             href="/contact"
-            className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-ink-50 shadow-soft transition-all hover:bg-ink-700 hover:shadow-lift"
+            className="rounded-full bg-ink-900 px-5 py-2.5 text-sm font-semibold text-ink-50 shadow-soft transition-all hover:bg-ink-700 hover:shadow-lift"
           >
             Offerte aanvragen
           </Link>
@@ -129,7 +129,7 @@ export default function Header() {
             </a>
             <Link
               href="/contact"
-              className="rounded-full bg-white px-5 py-3 text-center text-sm font-semibold text-ink-50"
+              className="rounded-full bg-ink-900 px-5 py-3 text-center text-sm font-semibold text-ink-50"
             >
               Offerte aanvragen
             </Link>

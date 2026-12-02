@@ -37,7 +37,7 @@ export default function ProjectCard({ project }: { project: Project }) {
               ))}
             </div>
           </div>
-          <span className="flex-none rounded-full bg-brand-500/15 p-2.5 text-accent-400 transition-all duration-300 group-hover:bg-white group-hover:text-ink-50">
+          <span className="flex-none rounded-full bg-brand-500/15 p-2.5 text-accent-400 transition-all duration-300 group-hover:bg-ink-900 group-hover:text-ink-50">
             <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-0.5" />
           </span>
         </div>

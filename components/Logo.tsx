@@ -3,15 +3,15 @@ import Image from "next/image";
 type LogoProps = {
   className?: string;
   /**
-   * Which artwork to use. "default"/"light" → white logo (for the dark UI),
-   * "dark" → black logo (for light backgrounds).
+   * Which artwork to use. "default"/"dark" → black logo (for the light UI),
+   * "light" → white logo (for dark backgrounds).
    */
   variant?: "default" | "light" | "dark";
 };
 
 export default function Logo({ className, variant = "default" }: LogoProps) {
   const src =
-    variant === "dark" ? "/logo/al-design-dark-trim.png" : "/logo/al-design-white-trim.png";
+    variant === "light" ? "/logo/al-design-white-trim.png" : "/logo/al-design-dark-trim.png";
   const autoClass = variant === "default" ? "logo-auto" : "";
   return (
     <Image

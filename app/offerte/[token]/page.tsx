@@ -40,7 +40,7 @@ export default async function PublicProposalPage({
   return (
     <div className="min-h-screen">
       {/* Top bar */}
-      <header className="border-b border-white/10">
+      <header className="border-b border-ink-900/10">
         <div className="container-px mx-auto flex h-16 max-w-3xl items-center justify-between">
           <Logo className="h-7 w-auto" />
           <StatusBadge status={proposal.status} />
@@ -69,7 +69,7 @@ export default async function PublicProposalPage({
         )}
 
         {/* Kenmerken: offertenummer + opmaakdatum */}
-        <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-2 rounded-2xl border border-white/10 bg-surface/60 p-5 text-sm sm:max-w-md">
+        <dl className="mt-6 grid grid-cols-2 gap-x-6 gap-y-2 rounded-2xl border border-ink-900/10 bg-surface/60 p-5 text-sm sm:max-w-md">
           <dt className="text-ink-500">Offertenummer</dt>
           <dd className="text-ink-700">{proposalNumber(proposal)}</dd>
           <dt className="text-ink-500">Opmaakdatum</dt>
@@ -97,7 +97,7 @@ export default async function PublicProposalPage({
         )}
 
         {proposal.status === "rejected" && (
-          <div className="mt-8 rounded-2xl border border-white/10 bg-surface/60 p-5 text-sm text-ink-500">
+          <div className="mt-8 rounded-2xl border border-ink-900/10 bg-surface/60 p-5 text-sm text-ink-500">
             Deze offerte is afgewezen. Neem gerust contact op als je vragen hebt.
           </div>
         )}
@@ -138,7 +138,7 @@ export default async function PublicProposalPage({
             De verwachte doorlooptijd: hoelang het duurt voordat het project klaar
             en online staat, gerekend vanaf akkoord op deze offerte.
           </p>
-          <div className="mt-4 flex items-center gap-3 rounded-2xl border border-white/10 bg-surface/60 p-5">
+          <div className="mt-4 flex items-center gap-3 rounded-2xl border border-ink-900/10 bg-surface/60 p-5">
             <Clock className="h-5 w-5 shrink-0 text-ink-500" />
             <span className="text-ink-700">{proposal.timeline}</span>
           </div>
@@ -150,7 +150,7 @@ export default async function PublicProposalPage({
             Investering
           </h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-2">
-            <div className="rounded-2xl border border-white/10 bg-surface/60 p-6">
+            <div className="rounded-2xl border border-ink-900/10 bg-surface/60 p-6">
               <p className="text-sm text-ink-500">Eenmalig</p>
               <p className="mt-2 font-display text-3xl font-medium text-ink-900">
                 {formatEuro(proposal.oneTimeFee)}
@@ -158,7 +158,7 @@ export default async function PublicProposalPage({
               <p className="mt-1 text-xs text-ink-400">excl. btw</p>
             </div>
             {proposal.monthlyFee > 0 && (
-              <div className="rounded-2xl border border-white/10 bg-surface/60 p-6">
+              <div className="rounded-2xl border border-ink-900/10 bg-surface/60 p-6">
                 <p className="text-sm text-ink-500">
                   {FEE_INTERVAL_LABELS[proposal.feeInterval]}
                 </p>
@@ -193,7 +193,7 @@ export default async function PublicProposalPage({
           <h2 className="font-display text-lg font-medium text-ink-800">
             Voorwaarden
           </h2>
-          <ul className="mt-4 space-y-3 rounded-2xl border border-white/10 bg-surface/60 p-5 text-sm text-ink-600">
+          <ul className="mt-4 space-y-3 rounded-2xl border border-ink-900/10 bg-surface/60 p-5 text-sm text-ink-600">
             <li>
               <span className="text-ink-500">Geldigheid:</span> deze offerte is{" "}
               {proposal.validityDays} dagen geldig, tot en met{" "}
@@ -212,7 +212,7 @@ export default async function PublicProposalPage({
         )}
 
         {/* Footer */}
-        <footer className="mt-16 border-t border-white/10 pt-8 text-sm text-ink-500">
+        <footer className="mt-16 border-t border-ink-900/10 pt-8 text-sm text-ink-500">
           <p>
             Vragen over deze offerte? Neem contact op met {site.name} via{" "}
             <a

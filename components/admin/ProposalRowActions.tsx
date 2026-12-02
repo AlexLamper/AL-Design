@@ -37,7 +37,7 @@ export default function ProposalRowActions({
           defaultValue={status}
           onChange={() => statusFormRef.current?.requestSubmit()}
           aria-label="Status wijzigen"
-          className="rounded-lg border border-white/10 bg-ink-100 px-2.5 py-1.5 text-xs text-ink-700 outline-none focus:border-accent-500"
+          className="rounded-lg border border-ink-900/10 bg-ink-100 px-2.5 py-1.5 text-xs text-ink-700 outline-none focus:border-accent-500"
         >
           {PROPOSAL_STATUSES.map((s) => (
             <option key={s} value={s}>
@@ -50,7 +50,7 @@ export default function ProposalRowActions({
       <button
         type="button"
         onClick={copyLink}
-        className="rounded-lg border border-white/10 px-2.5 py-1.5 text-xs font-medium text-ink-700 transition hover:bg-white/5"
+        className="rounded-lg border border-ink-900/10 px-2.5 py-1.5 text-xs font-medium text-ink-700 transition hover:bg-ink-900/5"
       >
         {copied ? "Gekopieerd!" : "Kopieer link"}
       </button>
@@ -58,14 +58,14 @@ export default function ProposalRowActions({
       <Link
         href={`/offerte/${token}`}
         target="_blank"
-        className="rounded-lg border border-white/10 px-2.5 py-1.5 text-xs font-medium text-ink-700 transition hover:bg-white/5"
+        className="rounded-lg border border-ink-900/10 px-2.5 py-1.5 text-xs font-medium text-ink-700 transition hover:bg-ink-900/5"
       >
         Bekijk
       </Link>
 
       <Link
         href={`/admin/${id}/edit`}
-        className="rounded-lg border border-white/10 px-2.5 py-1.5 text-xs font-medium text-ink-700 transition hover:bg-white/5"
+        className="rounded-lg border border-ink-900/10 px-2.5 py-1.5 text-xs font-medium text-ink-700 transition hover:bg-ink-900/5"
       >
         Bewerk
       </Link>

@@ -6,12 +6,12 @@ import { showcaseSites, shotUrl, type ShowcaseItem } from "@/lib/site";
 
 function ShotCard({ item }: { item: ShowcaseItem }) {
   return (
-    <figure className="mb-5 overflow-hidden rounded-xl border border-white/10 bg-surface shadow-lift ring-1 ring-black/40">
+    <figure className="mb-5 overflow-hidden rounded-xl border border-ink-900/10 bg-surface shadow-lift ring-1 ring-ink-900/5">
       {/* Tiny browser chrome for context */}
-      <div className="flex items-center gap-1.5 border-b border-white/5 bg-ink-100 px-3 py-2">
-        <span className="h-1.5 w-1.5 rounded-full bg-white/20" />
-        <span className="h-1.5 w-1.5 rounded-full bg-white/20" />
-        <span className="h-1.5 w-1.5 rounded-full bg-white/20" />
+      <div className="flex items-center gap-1.5 border-b border-ink-900/5 bg-ink-100 px-3 py-2">
+        <span className="h-1.5 w-1.5 rounded-full bg-ink-900/20" />
+        <span className="h-1.5 w-1.5 rounded-full bg-ink-900/20" />
+        <span className="h-1.5 w-1.5 rounded-full bg-ink-900/20" />
         <span className="ml-2 truncate text-[0.6rem] text-ink-500">{item.domain}</span>
       </div>
       {item.placeholder ? (
@@ -81,7 +81,7 @@ export default function HeroShowcase() {
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="animate-blob absolute left-1/4 top-1/4 h-64 w-64 rounded-full bg-accent-500/25 blur-3xl" />
         <div
-          className="animate-blob absolute bottom-1/4 right-1/5 h-72 w-72 rounded-full bg-white/[0.06] blur-3xl"
+          className="animate-blob absolute bottom-1/4 right-1/5 h-72 w-72 rounded-full bg-ink-900/[0.06] blur-3xl"
           style={{ animationDelay: "-6s" }}
         />
       </div>

@@ -15,7 +15,7 @@ export default function ProposalNotFound() {
       </p>
       <Link
         href="/"
-        className="mt-8 rounded-lg bg-brand-700 px-5 py-2.5 text-sm font-semibold text-ink-50 transition hover:bg-white"
+        className="mt-8 rounded-lg bg-brand-700 px-5 py-2.5 text-sm font-semibold text-ink-50 transition hover:bg-ink-800"
       >
         Naar {site.name}
       </Link>

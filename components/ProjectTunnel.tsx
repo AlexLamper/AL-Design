@@ -68,7 +68,7 @@ function TunnelStage({
       />
 
       <Link href={`/casus/${project.slug}`} className="block">
-        <div className="rounded-2xl ring-1 ring-ink-300/40 shadow-[0_40px_120px_-20px_rgba(0,0,0,0.8)]">
+        <div className="rounded-2xl ring-1 ring-ink-300/40 shadow-[0_40px_120px_-20px_rgba(15,23,42,0.28)]">
           <BrowserFrame
             domain={project.domain}
             shotUrl={shotUrl(project.slug)}
@@ -97,7 +97,7 @@ function TunnelStage({
               ))}
             </div>
           </div>
-          <span className="inline-flex flex-none items-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-semibold text-ink-50 shadow-lift transition-transform duration-300 group-hover:scale-105">
+          <span className="inline-flex flex-none items-center gap-2 rounded-full bg-ink-900 px-5 py-3 text-sm font-semibold text-ink-50 shadow-lift transition-transform duration-300 group-hover:scale-105">
             Bekijk project
             <ArrowUpRight className="h-4 w-4" />
           </span>

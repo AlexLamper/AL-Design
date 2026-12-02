@@ -75,7 +75,7 @@ export default function Services({
 
       {/* "Wij regelen alles" strip */}
       <Reveal delay={0.1}>
-        <div className="mt-10 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-surface-2 to-surface px-8 py-7">
+        <div className="mt-10 overflow-hidden rounded-2xl border border-ink-900/10 bg-gradient-to-br from-surface-2 to-surface px-8 py-7">
           <p className="text-center text-sm font-semibold uppercase tracking-widest text-accent-400">
             Complete service - wij regelen alles
           </p>
@@ -87,7 +87,7 @@ export default function Services({
             {everythingItems.map(({ icon: ItemIcon, label }) => (
               <div
                 key={label}
-                className="flex items-center gap-2 rounded-full border border-white/10 bg-ink-100 px-4 py-2 text-sm font-medium text-ink-700"
+                className="flex items-center gap-2 rounded-full border border-ink-900/10 bg-ink-100 px-4 py-2 text-sm font-medium text-ink-700"
               >
                 <ItemIcon className="h-4 w-4 text-accent-400" />
                 {label}
@@ -101,7 +101,7 @@ export default function Services({
         <Reveal className="mt-10 text-center" delay={0.1}>
           <Link
             href="/diensten"
-            className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-base font-semibold text-ink-50 shadow-lift transition-all hover:bg-ink-700"
+            className="group inline-flex items-center gap-2 rounded-full bg-ink-900 px-7 py-3.5 text-base font-semibold text-ink-50 shadow-lift transition-all hover:bg-ink-700"
           >
             Bekijk alle diensten &amp; prijzen
             <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />

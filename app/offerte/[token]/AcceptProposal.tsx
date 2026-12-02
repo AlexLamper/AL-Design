@@ -20,7 +20,7 @@ export default function AcceptProposal({ token }: { token: string }) {
   }, [state.ok]);
 
   return (
-    <section className="mt-14 rounded-2xl border border-white/10 bg-gradient-to-b from-surface-2 to-surface p-8 shadow-lift">
+    <section className="mt-14 rounded-2xl border border-ink-900/10 bg-gradient-to-b from-surface-2 to-surface p-8 shadow-lift">
       <h2 className="font-display text-xl font-medium text-ink-900">
         Akkoord op deze offerte
       </h2>
@@ -42,7 +42,7 @@ export default function AcceptProposal({ token }: { token: string }) {
             name="acceptedByName"
             required
             placeholder="Je volledige naam"
-            className="w-full max-w-sm rounded-lg border border-white/10 bg-ink-100 px-3 py-2.5 text-sm text-ink-900 outline-none transition focus:border-accent-500 focus:ring-1 focus:ring-accent-500"
+            className="w-full max-w-sm rounded-lg border border-ink-900/10 bg-ink-100 px-3 py-2.5 text-sm text-ink-900 outline-none transition focus:border-accent-500 focus:ring-1 focus:ring-accent-500"
           />
         </div>
 
@@ -55,7 +55,7 @@ export default function AcceptProposal({ token }: { token: string }) {
         <button
           type="submit"
           disabled={pending}
-          className="inline-flex items-center gap-2 rounded-lg bg-brand-700 px-6 py-3 text-sm font-semibold text-ink-50 transition hover:bg-white disabled:opacity-60"
+          className="inline-flex items-center gap-2 rounded-lg bg-brand-700 px-6 py-3 text-sm font-semibold text-ink-50 transition hover:bg-ink-800 disabled:opacity-60"
         >
           <Check className="h-4 w-4" />
           {pending ? "Bezig…" : "Offerte accepteren"}

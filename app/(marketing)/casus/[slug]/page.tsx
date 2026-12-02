@@ -72,7 +72,7 @@ export default async function ProjectPage({ params }: Params) {
               href={project.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="group mt-6 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-ink-50 shadow-lift transition-all hover:bg-ink-700"
+              className="group mt-6 inline-flex items-center gap-2 rounded-full bg-ink-900 px-6 py-3 text-sm font-semibold text-ink-50 shadow-lift transition-all hover:bg-ink-700"
             >
               Bezoek de website
               <ExternalLink className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -146,7 +146,7 @@ export default async function ProjectPage({ params }: Params) {
               <span className="text-sm text-ink-500">Volgend project</span>
               <p className="font-display text-lg font-medium text-ink-900">{next.name}</p>
             </div>
-            <span className="flex-none rounded-full bg-brand-500/15 p-2.5 text-accent-400 transition-all group-hover:bg-white group-hover:text-ink-50">
+            <span className="flex-none rounded-full bg-brand-500/15 p-2.5 text-accent-400 transition-all group-hover:bg-ink-900 group-hover:text-ink-50">
               <ArrowRight className="h-5 w-5" />
             </span>
           </Link>

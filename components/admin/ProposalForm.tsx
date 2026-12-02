@@ -12,7 +12,7 @@ import {
 import { saveProposalAction, type FormState } from "@/lib/proposal-actions";
 
 const inputClass =
-  "w-full rounded-lg border border-white/10 bg-ink-100 px-3 py-2.5 text-sm text-ink-900 outline-none transition focus:border-accent-500 focus:ring-1 focus:ring-accent-500";
+  "w-full rounded-lg border border-ink-900/10 bg-ink-100 px-3 py-2.5 text-sm text-ink-900 outline-none transition focus:border-accent-500 focus:ring-1 focus:ring-accent-500";
 const labelClass = "mb-1.5 block text-xs font-medium text-ink-600";
 
 function FieldError({ messages }: { messages?: string[] }) {
@@ -269,17 +269,17 @@ export default function ProposalForm({ proposal }: { proposal?: Proposal }) {
         </div>
       </section>
 
-      <div className="flex items-center gap-3 border-t border-white/10 pt-6">
+      <div className="flex items-center gap-3 border-t border-ink-900/10 pt-6">
         <button
           type="submit"
           disabled={pending}
-          className="rounded-lg bg-brand-700 px-5 py-2.5 text-sm font-semibold text-ink-50 transition hover:bg-white disabled:opacity-60"
+          className="rounded-lg bg-brand-700 px-5 py-2.5 text-sm font-semibold text-ink-50 transition hover:bg-ink-800 disabled:opacity-60"
         >
           {pending ? "Opslaan…" : "Opslaan"}
         </button>
         <Link
           href="/admin"
-          className="rounded-lg border border-white/10 px-5 py-2.5 text-sm font-medium text-ink-700 transition hover:bg-white/5"
+          className="rounded-lg border border-ink-900/10 px-5 py-2.5 text-sm font-medium text-ink-700 transition hover:bg-ink-900/5"
         >
           Annuleren
         </Link>

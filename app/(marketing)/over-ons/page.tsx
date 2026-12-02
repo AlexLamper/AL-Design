@@ -24,7 +24,7 @@ export default function OverOnsPage() {
             <span className="relative mt-3 inline-flex items-center justify-center gap-3">
               <span className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-accent-500/8 blur-2xl" />
               <Image
-                src="/logo/favicon-design-dark-transparent.png"
+                src="/logo/favicon-design-transparent.png"
                 alt=""
                 aria-hidden="true"
                 width={256}

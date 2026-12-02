@@ -203,7 +203,7 @@ export default function ServicesScroll() {
         <div className="container-px mx-auto mt-10 max-w-7xl text-center">
           <Link
             href="/diensten"
-            className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-base font-semibold text-ink-50 shadow-soft transition-all hover:bg-ink-700"
+            className="group inline-flex items-center gap-2 rounded-full bg-ink-900 px-7 py-3.5 text-base font-semibold text-ink-50 shadow-soft transition-all hover:bg-ink-700"
           >
             Bekijk alle diensten &amp; prijzen
             <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />
@@ -239,7 +239,7 @@ export default function ServicesScroll() {
         <Reveal>
           <Link
             href="/diensten"
-            className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-base font-semibold text-ink-50 shadow-soft transition-all hover:bg-ink-700"
+            className="group inline-flex items-center gap-2 rounded-full bg-ink-900 px-7 py-3.5 text-base font-semibold text-ink-50 shadow-soft transition-all hover:bg-ink-700"
           >
             Bekijk alle diensten &amp; prijzen
             <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />

@@ -25,7 +25,7 @@ export default function Founder() {
             />
           </div>
           {/* Floating stat strip */}
-          <div className="absolute -bottom-5 left-4 right-4 flex justify-between gap-2 rounded-2xl border border-white/10 bg-ink-50/90 px-5 py-4 shadow-lift backdrop-blur-sm">
+          <div className="absolute -bottom-5 left-4 right-4 flex justify-between gap-2 rounded-2xl border border-ink-900/10 bg-ink-50/90 px-5 py-4 shadow-lift backdrop-blur-sm">
             {highlights.map((h) => (
               <div key={h.label} className="text-center">
                 <p className="font-display text-xl font-medium text-ink-900">{h.value}</p>

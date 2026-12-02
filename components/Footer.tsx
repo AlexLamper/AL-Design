@@ -9,20 +9,20 @@ export default function Footer() {
       <div className="container-px mx-auto max-w-7xl py-14">
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-1">
-            <Logo className="h-14 w-auto" variant="light" />
+            <Logo className="h-14 w-auto" />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-ink-400">
               Op maat gemaakte websites die opvallen, snel laden en jouw klanten overtuigen.
             </p>
           </div>
 
           <div>
-            <h3 className="font-display text-sm font-semibold uppercase tracking-wider text-white">
+            <h3 className="font-display text-sm font-semibold uppercase tracking-wider text-ink-900">
               Navigatie
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               {navLinks.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="transition-colors hover:text-white">
+                  <Link href={link.href} className="transition-colors hover:text-ink-900">
                     {link.label}
                   </Link>
                 </li>
@@ -31,13 +31,13 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-display text-sm font-semibold uppercase tracking-wider text-white">
+            <h3 className="font-display text-sm font-semibold uppercase tracking-wider text-ink-900">
               Diensten
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               {services.map((s) => (
                 <li key={s.title}>
-                  <Link href="/diensten" className="transition-colors hover:text-white">
+                  <Link href="/diensten" className="transition-colors hover:text-ink-900">
                     {s.title}
                   </Link>
                 </li>
@@ -46,14 +46,14 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-display text-sm font-semibold uppercase tracking-wider text-white">
+            <h3 className="font-display text-sm font-semibold uppercase tracking-wider text-ink-900">
               Contact
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
               <li>
                 <a
                   href={`tel:${site.phoneIntl}`}
-                  className="inline-flex items-center gap-2 transition-colors hover:text-white"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-ink-900"
                 >
                   <Phone className="h-4 w-4" /> {site.phone}
                 </a>
@@ -61,7 +61,7 @@ export default function Footer() {
               <li>
                 <a
                   href={`mailto:${site.email}`}
-                  className="inline-flex items-center gap-2 transition-colors hover:text-white"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-ink-900"
                 >
                   <Mail className="h-4 w-4" /> {site.email}
                 </a>
@@ -70,7 +70,7 @@ export default function Footer() {
               <li className="pt-2">
                 <Link
                   href="/contact"
-                  className="inline-flex rounded-full bg-white px-5 py-2.5 font-semibold text-ink-50 transition-colors hover:bg-ink-700"
+                  className="inline-flex rounded-full bg-ink-900 px-5 py-2.5 font-semibold text-ink-50 transition-colors hover:bg-ink-700"
                 >
                   Offerte aanvragen
                 </Link>
@@ -83,7 +83,7 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} {site.name}. Alle rechten voorbehouden.
           </p>
-          <Link href="/privacy" className="transition-colors hover:text-white">
+          <Link href="/privacy" className="transition-colors hover:text-ink-900">
             Privacybeleid
           </Link>
         </div>

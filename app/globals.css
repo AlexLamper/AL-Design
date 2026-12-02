@@ -2,58 +2,131 @@
 
 @theme {
   /*
-   * Monochrome system to match the geometric black/white logo.
-   * "brand" and "accent" are neutral silver tones used as restrained
-   * accents (light text, hairline borders, subtle metallic gradients);
-   * pure white is the real highlight (white CTA buttons, headings).
+   * Light, monochrome system to match the geometric black/white logo.
+   * "brand" tones are near-black neutrals used as restrained accents
+   * (big numerals, hover borders, subtle bubbles); near-black is the real
+   * highlight (dark CTA buttons, headings).
    */
-  --color-brand-50: #f7f7f9;
-  --color-brand-100: #ededf0;
-  --color-brand-200: #d6d6db;
-  --color-brand-300: #c2c2c9;
-  --color-brand-400: #a6a6af;
-  --color-brand-500: #f0f0f3;
-  --color-brand-600: #f6f6f8;
-  --color-brand-700: #ffffff;
-  --color-brand-800: #d6d6db;
-  --color-brand-900: #c2c2c9;
+  --color-brand-50: #18181b;
+  --color-brand-100: #27272a;
+  --color-brand-200: #3f3f46;
+  --color-brand-300: #52525b;
+  --color-brand-400: #71717a;
+  --color-brand-500: #18181b;
+  --color-brand-600: #0a0a0c;
+  --color-brand-700: #0a0a0c;
+  --color-brand-800: #3f3f46;
+  --color-brand-900: #52525b;
 
   /* Electric-blue accent — the single pop of colour on the monochrome canvas */
-  --color-accent-400: #60a5fa;
+  --color-accent-300: #93c5fd;
+  --color-accent-400: #2563eb;
   --color-accent-500: #3b82f6;
-  --color-accent-600: #2563eb;
+  --color-accent-600: #1d4ed8;
 
   /*
-   * Ink ramp is INVERTED for the dark canvas:
-   * low numbers = darkest (surfaces / borders),
-   * high numbers = brightest (headings / strong text). Neutral grey, no tint.
+   * Ink ramp for the light canvas:
+   * low numbers = lightest (surfaces / borders),
+   * high numbers = darkest (headings / strong text). Neutral grey, no tint.
    */
-  --color-ink-50: #0a0a0c;
-  --color-ink-100: #141417;
-  --color-ink-200: #232327;
-  --color-ink-300: #34343a;
-  --color-ink-400: #6d6d76;
-  --color-ink-500: #909099;
-  --color-ink-600: #b6b6be;
-  --color-ink-700: #d2d2d8;
-  --color-ink-800: #e7e7ea;
-  --color-ink-900: #f7f7f9;
+  --color-ink-50: #ffffff;
+  --color-ink-100: #f4f4f5;
+  --color-ink-200: #e4e4e7;
+  --color-ink-300: #d4d4d8;
+  --color-ink-400: #a1a1aa;
+  --color-ink-500: #71717a;
+  --color-ink-600: #52525b;
+  --color-ink-700: #3f3f46;
+  --color-ink-800: #27272a;
+  --color-ink-900: #0a0a0c;
 
-  /* Glassy card surface that sits above the dark canvas */
-  --color-surface: #141417;
-  --color-surface-2: #1b1b20;
+  /* Card surfaces that sit on the light canvas */
+  --color-surface: #ffffff;
+  --color-surface-2: #fafafa;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-montserrat), var(--font-inter), ui-sans-serif, sans-serif;
 
-  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.5), 0 10px 30px rgba(0, 0, 0, 0.4);
-  --shadow-lift: 0 22px 60px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --shadow-soft: 0 1px 2px rgba(15, 15, 20, 0.04), 0 8px 24px rgba(15, 15, 20, 0.06);
+  --shadow-lift: 0 22px 50px rgba(15, 15, 20, 0.12), 0 0 0 1px rgba(15, 15, 20, 0.05);
 }
 
 :root {
-  --background: #08080a;
-  --foreground: #f7f7f9;
+  --background: #ffffff;
+  --foreground: #0a0a0c;
+  /* Hairlines / decorative strokes on the canvas */
+  --line: rgba(10, 10, 12, 0.06);
+  --sheen-base: #a1a1aa;
+  --sheen-hi: #0a0a0c;
+  --cta-from: #18181b;
+  --cta-to: #0a0a0c;
 }
+
+/* PREVIEW-PALETTES */
+:root[data-palette="b"] {
+  --background: #f7f5f0;
+  --foreground: #17140e;
+  --line: rgba(40, 30, 10, 0.07);
+  --sheen-base: #a39b8b;
+  --sheen-hi: #17140e;
+  --cta-from: #29241a;
+  --cta-to: #17140e;
+  --color-ink-50: #f7f5f0;
+  --color-ink-100: #efebe3;
+  --color-ink-200: #e2ddd2;
+  --color-ink-300: #cfc8ba;
+  --color-ink-400: #a39b8b;
+  --color-ink-500: #77705f;
+  --color-ink-600: #57503f;
+  --color-ink-700: #3d3729;
+  --color-ink-800: #29241a;
+  --color-ink-900: #17140e;
+  --color-brand-50: #29241a;
+  --color-brand-100: #3d3729;
+  --color-brand-200: #57503f;
+  --color-brand-500: #29241a;
+  --color-brand-600: #17140e;
+  --color-brand-700: #17140e;
+  --color-surface: #fffdf8;
+  --color-surface-2: #fbf8f1;
+  --color-accent-400: #c2410c;
+  --color-accent-500: #ea580c;
+  --color-accent-600: #9a3412;
+  --color-accent-300: #fdba74;
+  --shadow-soft: 0 1px 2px rgba(40, 30, 10, 0.05), 0 8px 24px rgba(40, 30, 10, 0.06);
+  --shadow-lift: 0 22px 50px rgba(40, 30, 10, 0.12), 0 0 0 1px rgba(40, 30, 10, 0.05);
+}
+
+:root[data-palette="c"] {
+  --background: #f3f6fb;
+  --foreground: #0b1220;
+  --line: rgba(15, 23, 42, 0.06);
+  --sheen-base: #94a3b8;
+  --sheen-hi: #1d4ed8;
+  --cta-from: #1e3a8a;
+  --cta-to: #0b1220;
+  --color-ink-50: #f3f6fb;
+  --color-ink-100: #e9eef5;
+  --color-ink-200: #dbe2ec;
+  --color-ink-300: #c3ccda;
+  --color-ink-400: #94a3b8;
+  --color-ink-500: #64748b;
+  --color-ink-600: #475569;
+  --color-ink-700: #334155;
+  --color-ink-800: #1e293b;
+  --color-ink-900: #0b1220;
+  --color-brand-50: #1e293b;
+  --color-brand-100: #1d4ed8;
+  --color-brand-200: #3b82f6;
+  --color-brand-500: #2563eb;
+  --color-brand-600: #1d4ed8;
+  --color-brand-700: #0b1220;
+  --color-surface: #ffffff;
+  --color-surface-2: #f8fafc;
+  --shadow-soft: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.06);
+  --shadow-lift: 0 22px 50px rgba(30, 58, 138, 0.14), 0 0 0 1px rgba(15, 23, 42, 0.05);
+}
+/* /PREVIEW-PALETTES */
 
 html {
   scroll-behavior: smooth;
@@ -124,11 +197,11 @@ body {
   animation: marquee-down 30s linear infinite;
 }
 
-/* Decorative grid background (hairline light lines on the dark canvas) */
+/* Decorative grid background (hairline dark lines on the light canvas) */
 .bg-grid {
   background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
   background-size: 56px 56px;
 }
 
@@ -137,8 +210,8 @@ body {
   background-image:
     repeating-radial-gradient(
       circle at center,
-      rgba(255, 255, 255, 0.08) 0,
-      rgba(255, 255, 255, 0.08) 1px,
+      var(--line) 0,
+      var(--line) 1px,
       transparent 1px,
       transparent 84px
     );
@@ -157,7 +230,7 @@ body {
 
 /* Soft glow text/utility */
 .text-glow {
-  text-shadow: 0 0 40px rgba(255, 255, 255, 0.35);
+  text-shadow: 0 0 40px rgba(59, 130, 246, 0.18);
 }
 
 /* Metallic sheen that sweeps across the hero wordmark */
@@ -169,12 +242,12 @@ body {
 .text-sheen {
   background-image: linear-gradient(
     110deg,
-    #5b5b63 0%,
-    #5b5b63 38%,
-    #ffffff 48%,
-    #cfe3ff 52%,
-    #5b5b63 62%,
-    #5b5b63 100%
+    var(--sheen-base) 0%,
+    var(--sheen-base) 38%,
+    var(--sheen-hi) 48%,
+    #3b82f6 52%,
+    var(--sheen-base) 62%,
+    var(--sheen-base) 100%
   );
   background-size: 200% 100%;
   -webkit-background-clip: text;
@@ -184,8 +257,13 @@ body {
 }
 
 ::selection {
-  background: #ffffff;
-  color: #08080a;
+  background: var(--foreground);
+  color: var(--background);
+}
+
+/* Dark call-to-action card: the one inverted block on the light canvas */
+.cta-card {
+  background-image: linear-gradient(to bottom, var(--cta-from), var(--cta-to));
 }
 
 /* Reduced motion respect */

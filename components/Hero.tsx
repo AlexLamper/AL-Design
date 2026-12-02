@@ -107,7 +107,7 @@ export default function Hero() {
           >
             <Link
               href="/contact"
-              className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-base font-medium text-ink-50 transition-all hover:bg-ink-700"
+              className="group inline-flex items-center gap-2 rounded-full bg-ink-900 px-7 py-3.5 text-base font-medium text-ink-50 transition-all hover:bg-ink-700"
             >
               Vraag een offerte aan
               <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" />

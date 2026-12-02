@@ -18,7 +18,7 @@ export default async function AdminLayout({
 
   return (
     <div className="min-h-screen">
-      <header className="sticky top-0 z-30 border-b border-white/10 bg-ink-50/80 backdrop-blur">
+      <header className="sticky top-0 z-30 border-b border-ink-900/10 bg-ink-50/80 backdrop-blur">
         <div className="container-px mx-auto flex h-16 max-w-5xl items-center justify-between">
           <Link href="/admin" className="flex items-center gap-3">
             <Logo className="h-7 w-auto" />
@@ -33,7 +33,7 @@ export default async function AdminLayout({
             <form action={logoutAction}>
               <button
                 type="submit"
-                className="rounded-lg border border-white/10 px-3 py-1.5 text-xs font-medium text-ink-700 transition hover:bg-white/5"
+                className="rounded-lg border border-ink-900/10 px-3 py-1.5 text-xs font-medium text-ink-700 transition hover:bg-ink-900/5"
               >
                 Uitloggen
               </button>

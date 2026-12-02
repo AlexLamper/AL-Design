@@ -20,7 +20,7 @@ export default async function LoginPage() {
         <Link href="/" className="mb-10 flex justify-center">
           <Logo className="h-10 w-auto" />
         </Link>
-        <div className="rounded-2xl border border-white/10 bg-surface/80 p-8 shadow-lift backdrop-blur">
+        <div className="rounded-2xl border border-ink-900/10 bg-surface/80 p-8 shadow-lift backdrop-blur">
           <h1 className="font-display text-xl font-medium text-ink-900">
             Beheer
           </h1>

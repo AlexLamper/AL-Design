@@ -4,7 +4,7 @@ import { useActionState } from "react";
 import { loginAction } from "@/lib/auth-actions";
 
 const inputClass =
-  "w-full rounded-lg border border-white/10 bg-ink-100 px-3 py-2.5 text-sm text-ink-900 outline-none transition focus:border-accent-500 focus:ring-1 focus:ring-accent-500";
+  "w-full rounded-lg border border-ink-900/10 bg-ink-100 px-3 py-2.5 text-sm text-ink-900 outline-none transition focus:border-accent-500 focus:ring-1 focus:ring-accent-500";
 
 export default function LoginForm() {
   const [state, action, pending] = useActionState(loginAction, {});
@@ -47,7 +47,7 @@ export default function LoginForm() {
       <button
         type="submit"
         disabled={pending}
-        className="w-full rounded-lg bg-brand-700 px-4 py-2.5 text-sm font-semibold text-ink-50 transition hover:bg-white disabled:opacity-60"
+        className="w-full rounded-lg bg-brand-700 px-4 py-2.5 text-sm font-semibold text-ink-50 transition hover:bg-ink-800 disabled:opacity-60"
       >
         {pending ? "Bezig…" : "Inloggen"}
       </button>
