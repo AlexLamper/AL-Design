@@ -70,7 +70,10 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#ffffff",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#08080a" },
+  ],
   width: "device-width",
   initialScale: 1,
 };
@@ -81,8 +84,18 @@ export default function RootLayout({
   return (
     <html
       lang="nl"
+      data-theme="light"
+      suppressHydrationWarning
       className={`${inter.variable} ${montserrat.variable} h-full antialiased`}
     >
+      <head>
+        {/* Apply the saved theme before first paint (no light/dark flash). */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}`,
+          }}
+        />
+      </head>
       <body className="flex min-h-full flex-col bg-transparent">
         {children}
         <Analytics />

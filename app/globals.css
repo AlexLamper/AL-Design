@@ -51,6 +51,10 @@
   --shadow-lift: 0 22px 50px rgba(15, 15, 20, 0.12), 0 0 0 1px rgba(15, 15, 20, 0.05);
 }
 
+html {
+  color-scheme: light;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #0a0a0c;
@@ -58,8 +62,81 @@
   --line: rgba(10, 10, 12, 0.06);
   --sheen-base: #a1a1aa;
   --sheen-hi: #0a0a0c;
+  --glow: rgba(59, 130, 246, 0.18);
+  /* Call-to-action card: dark block on the light canvas */
   --cta-from: #18181b;
   --cta-to: #0a0a0c;
+  --cta-fg: #ffffff;
+  --cta-muted: rgba(255, 255, 255, 0.7);
+  --cta-accent: #93c5fd;
+  --cta-btn-bg: #ffffff;
+  --cta-btn-fg: #0a0a0c;
+  --cta-line: rgba(255, 255, 255, 0.25);
+  --cta-hover: rgba(255, 255, 255, 0.1);
+  --cta-glow: rgba(59, 130, 246, 0.2);
+}
+
+/*
+ * Dark theme — the original monochrome-on-black look. Toggled via the
+ * sun/moon button in the header (data-theme="dark" on <html>).
+ * The ink ramp is INVERTED here: low numbers = darkest, high = brightest.
+ */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #08080a;
+  --foreground: #f7f7f9;
+  --line: rgba(255, 255, 255, 0.05);
+  --sheen-base: #5b5b63;
+  --sheen-hi: #ffffff;
+  --glow: rgba(255, 255, 255, 0.35);
+  --cta-from: #f5f5f5;
+  --cta-to: #d4d4d4;
+  --cta-fg: #171717;
+  --cta-muted: #525252;
+  --cta-accent: #2563eb;
+  --cta-btn-bg: #171717;
+  --cta-btn-fg: #ffffff;
+  --cta-line: #d4d4d4;
+  --cta-hover: #f5f5f5;
+  --cta-glow: rgba(23, 23, 23, 0.04);
+
+  --color-brand-50: #f7f7f9;
+  --color-brand-100: #ededf0;
+  --color-brand-200: #d6d6db;
+  --color-brand-300: #c2c2c9;
+  --color-brand-400: #a6a6af;
+  --color-brand-500: #f0f0f3;
+  --color-brand-600: #f6f6f8;
+  --color-brand-700: #ffffff;
+  --color-brand-800: #d6d6db;
+  --color-brand-900: #c2c2c9;
+
+  --color-accent-300: #93c5fd;
+  --color-accent-400: #60a5fa;
+  --color-accent-500: #3b82f6;
+  --color-accent-600: #2563eb;
+
+  --color-ink-50: #0a0a0c;
+  --color-ink-100: #141417;
+  --color-ink-200: #232327;
+  --color-ink-300: #34343a;
+  --color-ink-400: #6d6d76;
+  --color-ink-500: #909099;
+  --color-ink-600: #b6b6be;
+  --color-ink-700: #d2d2d8;
+  --color-ink-800: #e7e7ea;
+  --color-ink-900: #f7f7f9;
+
+  --color-surface: #141417;
+  --color-surface-2: #1b1b20;
+
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.5), 0 10px 30px rgba(0, 0, 0, 0.4);
+  --shadow-lift: 0 22px 60px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.08);
+}
+
+/* Black logo artwork → white on the dark theme */
+:root[data-theme="dark"] .logo-auto {
+  filter: invert(1);
 }
 
 html {
@@ -164,7 +241,7 @@ body {
 
 /* Soft glow text/utility */
 .text-glow {
-  text-shadow: 0 0 40px rgba(59, 130, 246, 0.18);
+  text-shadow: 0 0 40px var(--glow);
 }
 
 /* Metallic sheen that sweeps across the hero wordmark */
@@ -179,7 +256,7 @@ body {
     var(--sheen-base) 0%,
     var(--sheen-base) 38%,
     var(--sheen-hi) 48%,
-    #3b82f6 52%,
+    #93b4f0 52%,
     var(--sheen-base) 62%,
     var(--sheen-base) 100%
   );
